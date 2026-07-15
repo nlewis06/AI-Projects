@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Secrets
+config/.env
+
+# Pipeline outputs (generated, not source)
+output/
+output_hollywood/
+
+# OS
+.DS_Store

@@ -1,0 +1,33 @@
+# VISTA — Video Intelligence for SOP Transcription and Assembly
+# DCIPHER Task 84584
+
+# ── Transcription ──────────────────────────────────
+openai-whisper>=20231117
+
+# ── Speaker diarization ────────────────────────────
+pyannote.audio>=3.1.1
+
+# ── LLaMA (on-prem via Ollama) ─────────────────────
+ollama>=0.1.8
+
+# ── Frame extraction / video processing ────────────
+ffmpeg-python>=0.2.0
+Pillow>=10.0.0
+
+# ── Data handling ──────────────────────────────────
+pandas>=2.0.0
+numpy>=1.24.0
+
+# ── Foundry SDK (available in Code Workbook env) ───
+# foundry-platform-sdk  # pre-installed in Foundry — do not pip install
+
+# ── Utilities ──────────────────────────────────────
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tqdm>=4.65.0
+loguru>=0.7.0
+tenacity>=8.2.0        # retry logic for Ollama calls
+
+# ── Testing ────────────────────────────────────────
+pytest>=7.4.0
+pytest-mock>=3.11.0
