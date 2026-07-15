@@ -4,10 +4,10 @@ VISTA — Stage 4 + 5: Action term extraction and frame grabs
 Stage 4: LLaMA 70B reads transcript → identifies action terms + timestamps
 Stage 5: ffmpeg grabs 3 frames per action (before / on / after)
 
-Task 84584 blocker: No action-term library exists.
+Blocker: No action-term library exists.
 Mitigation: Prompt engineering with LLaMA to detect action words.
 
-Task 84584 frame strategy: Capture frame just prior to, on, and just after
+Frame strategy: Capture frame just prior to, on, and just after
 timestamps to compensate for audio/video offset drift.
 """
 
@@ -102,7 +102,7 @@ def extract_frames(
     """
     Grab 3 frames per action term from the video using ffmpeg.
 
-    Per Task 84584 spec:
+    Frame capture spec:
         "collect frame just prior to, on, and just after the timestamps
          of action-oriented words to make up for possible audio/video offsets."
 

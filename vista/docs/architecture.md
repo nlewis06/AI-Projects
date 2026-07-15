@@ -1,5 +1,5 @@
 # VISTA Architecture
-## DCIPHER Task 84584 — OpenSense/Llama Integration for Video-Based SOP Generation
+## OpenSense/Llama Integration for Video-Based SOP Generation
 
 ## Pipeline Stages
 
@@ -13,7 +13,7 @@
 | 6 | `pipeline/synthesis/synthesizer.py` | LLaMA 70B (Ollama) | SOP synthesis |
 | 7 | `pipeline/output/writer.py` | — | JSON + Markdown + Foundry row |
 
-## Blockers & Mitigations (from Task 84584)
+## Blockers & Mitigations
 
 ### Blocker 1: Multiple speakers
 - **Problem:** Whisper alone cannot distinguish speakers

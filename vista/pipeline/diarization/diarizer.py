@@ -1,7 +1,7 @@
 """
 VISTA — Stage 2: Speaker diarization
 pyannote-audio segments audio by speaker before Whisper transcription.
-Blocker mitigation: Task 84584 notes multiple speakers require diarization.
+Blocker mitigation: multiple speakers require diarization.
 
 Requires:
     pip install pyannote.audio

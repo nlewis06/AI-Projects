@@ -1,5 +1,5 @@
 # VISTA — Video Intelligence for SOP Transcription and Assembly
-### DCIPHER Task 84584 · CDC OD ORR OD
+### by Nigel Lewis
 
 VISTA converts instructional screen-recording videos into structured Standard Operating
 Procedures (SOPs) using an on-prem AI pipeline — no cloud APIs required.
@@ -57,8 +57,3 @@ python scripts/run_pipeline.py --video path/to/video.mp4 --output ./output
 ## Foundry Code Workbook
 Open `workbook/VISTA_pipeline.py` in a Foundry Code Workbook environment.
 Run cells top-to-bottom. The final cell writes results to the configured output Dataset.
-
-## References
-- Azure DevOps: ELIMS/DCIPHER Task 84584
-- Area: DCIPHER\Readiness\Readiness Sprint 18
-- Assignee: Nyako, Corey (CDC OD ORR OD) (CTR)

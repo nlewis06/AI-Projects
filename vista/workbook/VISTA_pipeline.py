@@ -1,7 +1,7 @@
 """
 VISTA — Foundry Code Workbook
 ==============================
-DCIPHER Task 84584 · CDC OD ORR OD
+Author: Nigel Lewis
 
 Run cells top-to-bottom in a Foundry Code Workbook environment.
 Each cell is delimited by # %% for notebook-style execution.
@@ -18,7 +18,6 @@ SETUP:
 
 # %% [markdown]
 # ## VISTA — Video Intelligence for SOP Transcription and Assembly
-# **Task 84584** · DCIPHER\Readiness\Readiness Sprint 18
 
 # %% Cell 1 — Imports & config
 import sys

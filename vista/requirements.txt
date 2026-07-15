@@ -1,5 +1,5 @@
 # VISTA — Video Intelligence for SOP Transcription and Assembly
-# DCIPHER Task 84584
+# by Nigel Lewis
 
 # ── Transcription ──────────────────────────────────
 openai-whisper>=20231117

@@ -3,7 +3,7 @@ VISTA — Stage 3: Transcription
 Whisper large-v3 transcribes audio with word-level timestamps.
 Speaker labels from pyannote are merged onto each segment.
 
-Task 84584 accuracy notes:
+Accuracy notes:
   - Low WER on clear audio
   - Degrades on: noisy audio, heavy jargon/acronyms, overlapping speakers
   - Collect frames just prior to, on, and after timestamps to offset audio/video drift
